@@ -1,0 +1,2 @@
+
+W:\projects\active\joplin-copy-plugin\joplin\packages\app-cli\tests\support\plugins\register_command

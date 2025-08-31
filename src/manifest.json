@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "joplin-ntb-copy-paste",
+	"app_min_version": "3.3",
+	"version": "0.1.5",
+	"name": "Copy/Paste commands for Notes and Notebooks",
+	"description": "Implements copy and paste command for notes and notebooks",
+	"author": "Kamil Horvat",
+	"homepage_url": "",
+	"repository_url": "",
+	"keywords": [],
+	"categories": [],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
