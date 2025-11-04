@@ -322,6 +322,7 @@ export class ClipboardImporter
 			joplin.views.dialogs.showToast({
 				message: msg,
 			});
+			joplin.clipboard.writeText("");
 			if (progressFid != '') {
 				Folder.delete(progressFid, true);
 			}

@@ -157,11 +157,6 @@ public async import(options: ImportOptions): Promise<ImportExportResult> {
 					const itemType = rawItem.type_;
 					const item = this.normalizeItemForExport(itemType, rawItem);
 	
-					if (item.encryption_applied || item.encryption_blob_encrypted) {
-						result.warnings.push(sprintf('This item is currently encrypted: %s "%s" (%s) and was not exported. You may wait for it to be decrypted and try again.', itemType, item.title ? item.title : item.id, item.id));
-						continue;
-					}
-	
 					try {
 						if (itemType === BaseModel.TYPE_RESOURCE) {
 							const resourcePath = await Resource.fullPath(item);
